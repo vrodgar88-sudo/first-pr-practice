@@ -17,4 +17,4 @@ push it, and open a pull request — without any risk to a real project.
 python greet.py
 ```
 
-This is meant to demonstrate the frist pull request workflow end to end.
+This is meant to demonstrate the first pull request workflow end to end.
